@@ -13,22 +13,22 @@ export const callTypes = new Map<UserStatus, string>([
 
 export const roles = [
   {
-    label: 'Superadmin',
+    label: 'Institutional',
     value: 'superadmin',
     icon: Shield,
   },
   {
-    label: 'Admin',
+    label: 'Accredited',
     value: 'admin',
     icon: UserCheck,
   },
   {
-    label: 'Manager',
+    label: 'Retirement',
     value: 'manager',
     icon: Users,
   },
   {
-    label: 'Cashier',
+    label: 'Individual',
     value: 'cashier',
     icon: CreditCard,
   },

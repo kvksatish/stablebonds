@@ -74,9 +74,9 @@ export function TasksImportDialog({
     >
       <DialogContent className='gap-2 sm:max-w-sm'>
         <DialogHeader className='text-start'>
-          <DialogTitle>Import Tasks</DialogTitle>
+          <DialogTitle>Import Bonds</DialogTitle>
           <DialogDescription>
-            Import tasks quickly from a CSV file.
+            Import bonds quickly from a CSV file.
           </DialogDescription>
         </DialogHeader>
         <Form {...form}>

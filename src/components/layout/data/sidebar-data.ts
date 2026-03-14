@@ -1,14 +1,17 @@
 import {
   Construction,
+  Gauge,
   LayoutDashboard,
   Monitor,
   Bug,
-  ListTodo,
+  Search,
   FileX,
   HelpCircle,
+  History,
   Lock,
   Bell,
-  Package,
+  Brain,
+  Newspaper,
   Palette,
   ServerOff,
   Settings,
@@ -22,30 +25,29 @@ import {
   Command,
   GalleryVerticalEnd,
 } from 'lucide-react'
-import { ClerkLogo } from '@/assets/clerk-logo'
 import { type SidebarData } from '../types'
 
 export const sidebarData: SidebarData = {
   user: {
-    name: 'satnaing',
-    email: 'satnaingdev@gmail.com',
-    avatar: '/avatars/shadcn.jpg',
+    name: '',
+    email: '',
+    avatar: '',
   },
   teams: [
     {
-      name: 'Shadcn Admin',
+      name: 'Stable Bonds',
       logo: Command,
-      plan: 'Vite + ShadcnUI',
+      plan: 'Agentic Investing',
     },
     {
-      name: 'Acme Inc',
+      name: 'Corporate Bonds',
       logo: GalleryVerticalEnd,
-      plan: 'Enterprise',
+      plan: 'Investment Grade',
     },
     {
-      name: 'Acme Corp.',
+      name: 'Government Bonds',
       logo: AudioWaveform,
-      plan: 'Startup',
+      plan: 'Treasury & Sovereign',
     },
   ],
   navGroups: [
@@ -53,53 +55,50 @@ export const sidebarData: SidebarData = {
       title: 'General',
       items: [
         {
-          title: 'Dashboard',
+          title: 'Portfolio Overview',
           url: '/',
           icon: LayoutDashboard,
         },
         {
-          title: 'Tasks',
+          title: 'Bond Discovery',
           url: '/tasks',
-          icon: ListTodo,
+          icon: Search,
         },
         {
-          title: 'Apps',
+          title: 'Agent Trades',
+          url: '/agent-trades',
+          icon: History,
+        },
+        {
+          title: 'AI Strategies',
           url: '/apps',
-          icon: Package,
+          icon: Brain,
         },
         {
-          title: 'Chats',
+          title: 'News & Analysis',
+          url: '/news',
+          icon: Newspaper,
+        },
+        {
+          title: 'AI Advisor',
           url: '/chats',
           badge: '3',
           icon: MessagesSquare,
         },
         {
-          title: 'Users',
+          title: 'Investors',
           url: '/users',
           icon: Users,
         },
         {
-          title: 'Secured by Clerk',
-          icon: ClerkLogo,
-          items: [
-            {
-              title: 'Sign In',
-              url: '/clerk/sign-in',
-            },
-            {
-              title: 'Sign Up',
-              url: '/clerk/sign-up',
-            },
-            {
-              title: 'User Management',
-              url: '/clerk/user-management',
-            },
-          ],
+          title: 'Agent Consumption',
+          url: '/agent-consumption',
+          icon: Gauge,
         },
       ],
     },
     {
-      title: 'Pages',
+      title: 'Trading',
       items: [
         {
           title: 'Auth',
@@ -161,7 +160,7 @@ export const sidebarData: SidebarData = {
       ],
     },
     {
-      title: 'Other',
+      title: 'Account',
       items: [
         {
           title: 'Settings',

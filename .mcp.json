@@ -1,0 +1,44 @@
+{
+  "mcpServers": {
+    "claude-flow": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@claude-flow/cli@latest",
+        "mcp",
+        "start"
+      ],
+      "env": {
+        "npm_config_update_notifier": "false",
+        "CLAUDE_FLOW_MODE": "v3",
+        "CLAUDE_FLOW_HOOKS_ENABLED": "true",
+        "CLAUDE_FLOW_TOPOLOGY": "hierarchical-mesh",
+        "CLAUDE_FLOW_MAX_AGENTS": "15",
+        "CLAUDE_FLOW_MEMORY_BACKEND": "hybrid"
+      },
+      "autoStart": false
+    },
+    "plate": {
+      "description": "Plate editors, plugins and components",
+      "type": "stdio",
+      "command": "npx",
+      "args": ["shadcn@latest", "mcp"]
+    },
+    "pinelabs": {
+      "description": "Pine Labs payment gateway - orders, refunds, settlements, subscriptions",
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://mcp.pinelabs.com/sse",
+        "--header",
+        "x-business-name:${BUSINESS_NAME}"
+      ],
+      "env": {
+        "BUSINESS_NAME": "stable_bonds",
+        "PINELABS_MID": "121427",
+        "PINELABS_CLIENT_ID": "b7f25fa2-edcc-4426-b988-8e9b7a33a632",
+        "PINELABS_CLIENT_SECRET": "c355d585179a49dbbd715bf2ac476d84"
+      }
+    }
+  }
+}

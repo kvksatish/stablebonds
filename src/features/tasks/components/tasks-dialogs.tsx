@@ -51,15 +51,15 @@ export function TasksDialogs() {
               }, 500)
               showSubmittedData(
                 currentRow,
-                'The following task has been deleted:'
+                'The following bond has been removed:'
               )
             }}
             className='max-w-md'
-            title={`Delete this task: ${currentRow.id} ?`}
+            title={`Remove this bond: ${currentRow.id} ?`}
             desc={
               <>
-                You are about to delete a task with the ID{' '}
-                <strong>{currentRow.id}</strong>. <br />
+                You are about to remove the bond with ID{' '}
+                <strong>{currentRow.id}</strong> from your portfolio. <br />
                 This action cannot be undone.
               </>
             }

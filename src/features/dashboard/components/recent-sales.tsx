@@ -6,76 +6,78 @@ export function RecentSales() {
       <div className='flex items-center gap-4'>
         <Avatar className='h-9 w-9'>
           <AvatarImage src='/avatars/01.png' alt='Avatar' />
-          <AvatarFallback>OM</AvatarFallback>
+          <AvatarFallback>UT</AvatarFallback>
         </Avatar>
         <div className='flex flex-1 flex-wrap items-center justify-between'>
           <div className='space-y-1'>
-            <p className='text-sm leading-none font-medium'>Olivia Martin</p>
+            <p className='text-sm leading-none font-medium'>US Treasury 10Y</p>
             <p className='text-sm text-muted-foreground'>
-              olivia.martin@email.com
+              Maturity: 2034 | Yield: 4.25%
             </p>
           </div>
-          <div className='font-medium'>+$1,999.00</div>
+          <div className='font-medium'>+₹1,999.00</div>
         </div>
       </div>
       <div className='flex items-center gap-4'>
         <Avatar className='flex h-9 w-9 items-center justify-center space-y-0 border'>
           <AvatarImage src='/avatars/02.png' alt='Avatar' />
-          <AvatarFallback>JL</AvatarFallback>
+          <AvatarFallback>AC</AvatarFallback>
         </Avatar>
         <div className='flex flex-1 flex-wrap items-center justify-between'>
           <div className='space-y-1'>
-            <p className='text-sm leading-none font-medium'>Jackson Lee</p>
+            <p className='text-sm leading-none font-medium'>Apple Corp Bond 2030</p>
             <p className='text-sm text-muted-foreground'>
-              jackson.lee@email.com
+              Maturity: 2030 | Yield: 3.85%
             </p>
           </div>
-          <div className='font-medium'>+$39.00</div>
+          <div className='font-medium'>+₹39.00</div>
         </div>
       </div>
       <div className='flex items-center gap-4'>
         <Avatar className='h-9 w-9'>
           <AvatarImage src='/avatars/03.png' alt='Avatar' />
-          <AvatarFallback>IN</AvatarFallback>
+          <AvatarFallback>MS</AvatarFallback>
         </Avatar>
         <div className='flex flex-1 flex-wrap items-center justify-between'>
           <div className='space-y-1'>
-            <p className='text-sm leading-none font-medium'>Isabella Nguyen</p>
+            <p className='text-sm leading-none font-medium'>MSFT Senior Note 2028</p>
             <p className='text-sm text-muted-foreground'>
-              isabella.nguyen@email.com
+              Maturity: 2028 | Yield: 3.62%
             </p>
           </div>
-          <div className='font-medium'>+$299.00</div>
+          <div className='font-medium'>+₹299.00</div>
         </div>
       </div>
 
       <div className='flex items-center gap-4'>
         <Avatar className='h-9 w-9'>
           <AvatarImage src='/avatars/04.png' alt='Avatar' />
-          <AvatarFallback>WK</AvatarFallback>
+          <AvatarFallback>GB</AvatarFallback>
         </Avatar>
         <div className='flex flex-1 flex-wrap items-center justify-between'>
           <div className='space-y-1'>
-            <p className='text-sm leading-none font-medium'>William Kim</p>
-            <p className='text-sm text-muted-foreground'>will@email.com</p>
+            <p className='text-sm leading-none font-medium'>German Bund 2032</p>
+            <p className='text-sm text-muted-foreground'>
+              Maturity: 2032 | Yield: 2.45%
+            </p>
           </div>
-          <div className='font-medium'>+$99.00</div>
+          <div className='font-medium'>+₹99.00</div>
         </div>
       </div>
 
       <div className='flex items-center gap-4'>
         <Avatar className='h-9 w-9'>
           <AvatarImage src='/avatars/05.png' alt='Avatar' />
-          <AvatarFallback>SD</AvatarFallback>
+          <AvatarFallback>JG</AvatarFallback>
         </Avatar>
         <div className='flex flex-1 flex-wrap items-center justify-between'>
           <div className='space-y-1'>
-            <p className='text-sm leading-none font-medium'>Sofia Davis</p>
+            <p className='text-sm leading-none font-medium'>JPM Green Bond 2029</p>
             <p className='text-sm text-muted-foreground'>
-              sofia.davis@email.com
+              Maturity: 2029 | Yield: 4.10%
             </p>
           </div>
-          <div className='font-medium'>+$39.00</div>
+          <div className='font-medium'>+₹39.00</div>
         </div>
       </div>
     </div>

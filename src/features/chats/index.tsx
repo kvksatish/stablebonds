@@ -82,7 +82,7 @@ export function Chats() {
             <div className='sticky top-0 z-10 -mx-4 bg-background px-4 pb-3 shadow-md sm:static sm:z-auto sm:mx-0 sm:p-0 sm:shadow-none'>
               <div className='flex items-center justify-between py-2'>
                 <div className='flex gap-2'>
-                  <h1 className='text-2xl font-bold'>Inbox</h1>
+                  <h1 className='text-2xl font-bold'>AI Advisor</h1>
                   <MessagesSquare size={20} />
                 </div>
 
@@ -326,9 +326,9 @@ export function Chats() {
                   <MessagesSquare className='size-8' />
                 </div>
                 <div className='space-y-2 text-center'>
-                  <h1 className='text-xl font-semibold'>Your messages</h1>
+                  <h1 className='text-xl font-semibold'>Your AI Advisor</h1>
                   <p className='text-sm text-muted-foreground'>
-                    Send a message to start a chat.
+                    Start a conversation to get bond investment insights.
                   </p>
                 </div>
                 <Button onClick={() => setCreateConversationDialog(true)}>

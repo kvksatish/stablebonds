@@ -36,12 +36,12 @@ export function UsersMultiDeleteDialog<TData>({
     onOpenChange(false)
 
     toast.promise(sleep(2000), {
-      loading: 'Deleting users...',
+      loading: 'Removing investors...',
       success: () => {
         setValue('')
         table.resetRowSelection()
-        return `Deleted ${selectedRows.length} ${
-          selectedRows.length > 1 ? 'users' : 'user'
+        return `Removed ${selectedRows.length} ${
+          selectedRows.length > 1 ? 'investors' : 'investor'
         }`
       },
       error: 'Error',
@@ -60,14 +60,14 @@ export function UsersMultiDeleteDialog<TData>({
             className='me-1 inline-block stroke-destructive'
             size={18}
           />{' '}
-          Delete {selectedRows.length}{' '}
-          {selectedRows.length > 1 ? 'users' : 'user'}
+          Remove {selectedRows.length}{' '}
+          {selectedRows.length > 1 ? 'investors' : 'investor'}
         </span>
       }
       desc={
         <div className='space-y-4'>
           <p className='mb-2'>
-            Are you sure you want to delete the selected users? <br />
+            Are you sure you want to remove the selected investors? <br />
             This action cannot be undone.
           </p>
 

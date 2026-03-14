@@ -113,16 +113,16 @@ export function TasksTable({ data }: DataTableProps) {
     >
       <DataTableToolbar
         table={table}
-        searchPlaceholder='Filter by title or ID...'
+        searchPlaceholder='Filter by bond name or ID...'
         filters={[
           {
             columnId: 'status',
-            title: 'Status',
+            title: 'Rating',
             options: statuses,
           },
           {
             columnId: 'priority',
-            title: 'Priority',
+            title: 'Yield',
             options: priorities,
           },
         ]}
